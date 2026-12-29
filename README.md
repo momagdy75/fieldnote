@@ -2,6 +2,8 @@
 
 An inspection checklist that keeps working with no signal, then merges cleanly with what the office changed in the meantime. Built with Flutter.
 
+**[Try the live demo](https://momagdy75.github.io/fieldnote/)** in your browser. Nothing to install.
+
 <img src="docs/offline.png" width="300" alt="Fieldnote working offline with three changes waiting to sync">
 
 Turn the network switch off, mark a few checks, press "Simulate an office edit", then turn it back on. Both sets of changes survive.
